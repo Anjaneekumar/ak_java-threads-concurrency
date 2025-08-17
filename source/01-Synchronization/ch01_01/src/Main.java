@@ -2,6 +2,7 @@ public class Main {
 
     public static void main(String[] args) {
 
+        // This is what supposed to do
 //        Step 1
 //        MyRunnable myRunnable1 = new MyRunnable();
 //        Thread thread1 = new Thread(myRunnable1, "Thread1");
@@ -13,6 +14,7 @@ public class Main {
 //        thread2.start();
 
 //        Step 2
+//        THis is actually causing Race condition
         MyRunnable myRunnable = new MyRunnable();
         Thread thread1 = new Thread(myRunnable, "Thread1");
         Thread thread2 = new Thread(myRunnable, "Thread2");
